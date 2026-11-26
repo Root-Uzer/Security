@@ -6,11 +6,9 @@ https://threatview.io/Downloads/IP-High-Confidence-Feed.txt
 https://raw.githubusercontent.com/elliotwutingfeng/ThreatFox-IOC-IPs/main/ips.txt
 https://cinsscore.com/list/ci-badguys.txt
 https://lists.blocklist.de/lists/all.txt
+https://blocklist.greensnow.co/greensnow.txt
+https://danger.rulez.sk/projects/bruteforceblocker/blist.php
 https://raw.githubusercontent.com/stamparm/ipsum/master/levels/3.txt
 https://raw.githubusercontent.com/borestad/blocklist-abuseipdb/refs/heads/main/abuseipdb-s100-7d.ipv4
 https://sigs.interserver.net/iprbl.txt
 https://raw.githubusercontent.com/SecOps-Institute/Tor-IP-Addresses/master/tor-exit-nodes.lst
-https://lists.blocklist.de/lists/all.txt
-https://cinsscore.com/list/ci-badguys.txt
-https://www.binarydefense.com/banlist.txt
-https://danger.rulez.sk/projects/bruteforceblocker/blist.php
